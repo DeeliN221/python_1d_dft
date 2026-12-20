@@ -13,3 +13,7 @@
   - 此项目不涉及赝势和基组的概念
 
 [理论参考.pdf](./Larsen_Lyon_Theory.pdf)
+
+## 许可
+
+Yohei Tamura 的原教程和代码沿用 [MIT 许可证](LICENSE)。[MITNC-1.0](LICENSE-MITNC) 仅适用于本说明和笔记本中由 DeeliN221 持有版权的独立原创增补（如有）。第三方译文、图片和参考文献沿用原许可。
